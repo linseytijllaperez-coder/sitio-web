@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 5 - Formularios</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .dark-header {
+            background-color: #be59b1;
+            color: rgb(94, 6, 57);
+            padding: 2rem;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .dark-header h1 { font-size: 3.5rem; font-weight: 300; }
+        .dark-header p { font-size: 2rem; font-weight: 300; }
+    </style>
+</head>
+<body class="bg-white">
+
+    <header class="dark-header">
+        <h1>Actividad 5</h1>
+        <p>Formularios</p>
+    </header>
+
+    <div class="container">
+        <form class="row g-3 needs-validation">
+            <div class="col-md-4">
+                <label class="form-label">First name</label>
+                <input type="text" class="form-control is-valid" value="Marco" required>
+                <div class="valid-feedback">Bien!</div>
+            </div>
+
+            <div class="col-md-4">
+                <label class="form-label">Last name</label>
+                <input type="text" class="form-control is-valid" value="Escalera" required>
+                <div class="valid-feedback">Bien!</div>
+            </div>
+
+            <div class="col-md-4">
+                <label class="form-label">Username</label>
+                <div class="input-group has-validation">
+                    <span class="input-group-text">@</span>
+                    <input type="text" class="form-control is-invalid" value="dfasdfas" required>
+                    <div class="invalid-feedback">Por favor elija un nombre de usuario.</div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Direccion</label>
+                <input type="text" class="form-control is-invalid" value="dfasdfas" required>
+                <div class="invalid-feedback">Por favor, proporcione una dirección válida.</div>
+            </div>
+
+            <div class="col-md-3">
+                <label class="form-label">Departamento</label>
+                <select class="form-select is-invalid" required>
+                    <option selected disabled value="">Oruro</option>
+                    <option>La Paz</option>
+                    <option>Cochabamba</option>
+                </select>
+                <div class="invalid-feedback">Por favor, seleccione un departamento.</div>
+            </div>
+
+            <div class="col-md-3">
+                <label class="form-label">Telefono</label>
+                <input type="number" class="form-control is-invalid" value="4345345" required>
+                <div class="invalid-feedback">Por favor ingrese un telefono valido.</div>
+            </div>
+
+            <div class="col-12">
+                <div class="form-check">
+                    <input class="form-check-input is-invalid" type="checkbox" value="" id="invalidCheck" required checked>
+                    <label class="form-check-label text-danger" for="invalidCheck">
+                        Acepte los terminos y condiciones
+                    </label>
+                    <div class="invalid-feedback d-block">Debes aceptar antes de enviar</div>
+                </div>
+            </div>
+
+            <div class="col-12 mt-4">
+                <button class="btn btn-primary px-4" type="submit">Enviar Formulario</button>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>
